@@ -30,13 +30,17 @@ import '../styles/home.css';
     <section class="proof-strip">
       <h2>Proof from partners</h2>
       <div class="proof-grid">
-        <article class="proof-card">
-          <p>“Hanazono understood restraint immediately — the installation felt composed, not decorated.”</p>
-          <p class="proof-meta">Kenji S., Tokyo Grand Hotel</p>
+        <article class="proof-card-shell">
+          <div class="proof-card">
+            <p>“Hanazono understood restraint immediately — the installation felt composed, not decorated.”</p>
+            <p class="proof-meta">Kenji S., Tokyo Grand Hotel</p>
+          </div>
         </article>
-        <article class="proof-card">
-          <p>“Our ceremony florals read editorial, not Pinterest. Exactly the tone we wanted.”</p>
-          <p class="proof-meta">Mariko T., Verdant Events</p>
+        <article class="proof-card-shell">
+          <div class="proof-card">
+            <p>“Our ceremony florals read editorial, not Pinterest. Exactly the tone we wanted.”</p>
+            <p class="proof-meta">Mariko T., Verdant Events</p>
+          </div>
         </article>
       </div>
     </section>
@@ -45,17 +49,29 @@ import '../styles/home.css';
       <h2>Commission lanes</h2>
       <div class="lane-grid">
         <article class="lane-card">
-          <div class="lane-icon" aria-hidden="true">✿</div>
+          <div class="lane-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 3c-4 3-7 6-7 10a7 7 0 0 0 14 0c0-4-3-7-7-10z" />
+            </svg>
+          </div>
           <h3>Weddings</h3>
           <p>Seasonal ceremony work for couples and planners who care about craft.</p>
         </article>
         <article class="lane-card">
-          <div class="lane-icon" aria-hidden="true">◆</div>
+          <div class="lane-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M4 4h16v16H4z" />
+            </svg>
+          </div>
           <h3>Corporate gifting</h3>
           <p>Programs for hospitality teams and offices that need a quiet signature.</p>
         </article>
         <article class="lane-card">
-          <div class="lane-icon" aria-hidden="true">❋</div>
+          <div class="lane-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7L12 16.8 5.7 21l2.3-7-6-4.6h7.6z" />
+            </svg>
+          </div>
           <h3>Subscriptions</h3>
           <p>Rotating arrangements composed around what is in season in Tokyo.</p>
         </article>

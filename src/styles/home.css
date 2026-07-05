@@ -86,12 +86,46 @@
 }
 
 .lane-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  margin-bottom: 1rem;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
   font-size: var(--text-xl);
   line-height: 1;
   color: var(--color-accent);
 }
 
-/* Intentional off-spec values for typeset mechanical pre-scan testing */
+.proof-card-shell {
+  padding: 1rem;
+  border: 1px solid rgb(42 33 24 / 0.12);
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 1px 3px rgb(42 33 24 / 0.06);
+}
+
+.proof-card {
+  padding: 1.25rem;
+  border: 1px solid rgb(42 33 24 / 0.1);
+  border-left: 4px solid var(--color-accent);
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.layout-cramped-chip {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 4px;
+  border: 1px solid rgb(42 33 24 / 0.16);
+  border-radius: 0.5rem;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* Intentional layout patterns for mechanical pre-scan testing */
 
 .hero-eyebrow {
   font-size: 12.6px;
