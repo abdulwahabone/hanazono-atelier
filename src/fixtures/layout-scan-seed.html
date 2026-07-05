@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <!--
   Intentional layout anti-patterns for /impeccable layout mechanical pre-scan.
+  Self-contained: all seeded styles live in this file so production CSS stays clean.
   Run: node .cursor/skills/impeccable/scripts/detect.mjs --scope layout src/fixtures/layout-scan-seed.html
 -->
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <title>Layout scan seed</title>
-    <link rel="stylesheet" href="../styles/home.css" />
-    <link rel="stylesheet" href="../styles/typography.css" />
     <link rel="stylesheet" href="../styles/tokens.css" />
+    <link rel="stylesheet" href="../styles/typography.css" />
     <style>
       /* monotonous-spacing — must live in this file (detector regex scans HTML only) */
       .mono-seed-a { padding: 16px; margin: 16px; }
@@ -24,6 +24,57 @@
       .mono-seed-j { margin: 16px; }
       .mono-seed-k { padding: 16px; }
       .mono-seed-l { margin-top: 16px; }
+
+      /* icon-tile-stack seed (formerly .lane-icon in home.css).
+         No margin-top: a padded/margined child would insulate the parent's
+         border-top and suppress the cramped-padding seed on .seed-lanes. */
+      .seed-lane-grid {
+        display: grid;
+        gap: 16px;
+        grid-template-columns: repeat(auto-fit, minmax(17.5rem, 1fr));
+      }
+
+      .seed-lane-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 72px;
+        height: 72px;
+        margin-bottom: 16px;
+        border-radius: 18px;
+        background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
+        color: #8b4a6b;
+      }
+
+      /* cramped-padding seed: children flush against the section's border-top */
+      .seed-lanes {
+        margin-top: 16px;
+        padding: 0;
+        border-top: 1px solid rgb(42 33 24 / 0.16);
+      }
+
+      /* nested-cards seed (formerly .proof-card-shell / .proof-card in home.css) */
+      .seed-proof {
+        margin-top: 16px;
+        padding-top: 16px;
+        border-top: 1px solid rgb(42 33 24 / 0.16);
+      }
+
+      .seed-card-shell {
+        padding: 16px;
+        border: 1px solid rgb(42 33 24 / 0.12);
+        border-radius: 1rem;
+        background: #fff;
+        box-shadow: 0 1px 3px rgb(42 33 24 / 0.06);
+      }
+
+      .seed-card {
+        padding: 16px;
+        border: 1px solid rgb(42 33 24 / 0.1);
+        border-left: 4px solid #8b4a6b;
+        border-radius: 0.75rem;
+        background: #fff;
+      }
 
       .layout-flush-box {
         display: inline-block;
@@ -77,11 +128,11 @@
       <h1>Layout scan seed</h1>
       <p>Planted layout-scope findings for mechanical pre-scan validation.</p>
 
-      <section class="lanes">
+      <section class="seed-lanes">
         <h2>Commission lanes</h2>
-        <div class="lane-grid">
-          <article class="lane-card">
-            <div class="lane-icon" aria-hidden="true">
+        <div class="seed-lane-grid">
+          <article class="seed-lane-card">
+            <div class="seed-lane-icon" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M12 3c-4 3-7 6-7 10a7 7 0 0 0 14 0c0-4-3-7-7-10z" />
               </svg>
@@ -89,8 +140,8 @@
             <h3>Weddings</h3>
             <p>Seasonal ceremony work for couples and planners who care about craft.</p>
           </article>
-          <article class="lane-card">
-            <div class="lane-icon" aria-hidden="true">
+          <article class="seed-lane-card">
+            <div class="seed-lane-icon" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M4 6h16v12H4z" />
               </svg>
@@ -101,10 +152,10 @@
         </div>
       </section>
 
-      <section class="proof-strip">
+      <section class="seed-proof">
         <h2>Proof from partners</h2>
-        <article class="proof-card-shell border shadow rounded">
-          <div class="proof-card border rounded">
+        <article class="seed-card-shell border shadow rounded">
+          <div class="seed-card border rounded">
             <p>Nested card shell for layout scan testing — card inside card.</p>
           </div>
         </article>

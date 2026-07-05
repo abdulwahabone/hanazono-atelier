@@ -102,7 +102,7 @@ small,
 nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem 1.5rem;
+  gap: var(--space-md) var(--space-lg);
   font-size: var(--text-sm);
   font-weight: var(--font-weight-medium);
   letter-spacing: var(--tracking-wide);
@@ -121,16 +121,16 @@ nav a:focus-visible {
 /* ——— Page shell ——— */
 
 header {
-  padding: clamp(1.25rem, 3vw, 2rem) clamp(1.25rem, 5vw, 3.5rem);
+  padding: clamp(1.25rem, 3vw, 2rem) var(--space-gutter);
   border-bottom: 1px solid rgb(42 33 24 / 0.08);
 }
 
 main {
-  padding: clamp(2rem, 6vw, 4.5rem) clamp(1.25rem, 5vw, 3.5rem);
+  padding: clamp(2rem, 6vw, 4.5rem) var(--space-gutter);
 }
 
 main > h1 {
-  margin-bottom: 0.75rem;
+  margin-bottom: var(--space-sm);
 }
 
 main > .lead {
@@ -152,7 +152,8 @@ a {
   line-height: 1;
   letter-spacing: var(--tracking-wide);
   text-decoration: none;
-  padding: 0.875rem 1.25rem;
+  /* 16px block padding keeps the 14px-label buttons at a ≥44px touch target */
+  padding: var(--space-md) var(--space-lg);
 }
 
 .cta-primary {
@@ -175,6 +176,6 @@ a {
 .cta-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem 1rem;
-  margin-top: 1.75rem;
+  gap: var(--space-sm) var(--space-md);
+  margin-top: var(--space-xl);
 }

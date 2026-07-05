@@ -31,8 +31,22 @@ rounded:
   sm: "4px"
   md: "8px"
   lg: "16px"
+spacing:
+  2xs: "0.25rem"
+  xs: "0.5rem"
+  sm: "0.75rem"
+  md: "1rem"
+  lg: "1.5rem"
+  xl: "2rem"
+  2xl: "3rem"
+  3xl: "4rem"
+  gutter: "clamp(1.25rem, 5vw, 3.5rem)"
+  section: "clamp(3rem, 8vw, 5.5rem)"
+  section-pad: "clamp(2rem, 5vw, 3.5rem)"
 ---
 
 # Design System: Hanazono Atelier
 
 Body at 16px, labels at 14px, captions at 12px. Display headings use fluid clamp.
+
+Spacing runs on a 4pt scale (`--space-2xs` through `--space-3xl`) with fluid tokens for page gutters and section rhythm: wide gap above each section rule (`--space-section`), tighter inset below it (`--space-section-pad`). Tight groupings inside sections, generous separations between them.
