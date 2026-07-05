@@ -115,16 +115,6 @@
   background: #fff;
 }
 
-.layout-cramped-chip {
-  display: inline-block;
-  margin-top: 2rem;
-  padding: 4px;
-  border: 1px solid rgb(42 33 24 / 0.16);
-  border-radius: 0.5rem;
-  font-size: 16px;
-  line-height: 1.4;
-}
-
 /* Intentional layout patterns for mechanical pre-scan testing */
 
 .hero-eyebrow {
