@@ -1,29 +1,65 @@
 ---
-import '../styles/tokens.css';
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
 ---
-<html lang="ja">
-  <head>
-    <meta charset="utf-8" />
-    <title>Hanazono Atelier — Seasonal florals for weddings and gifting</title>
-  </head>
-  <body>
-    <header>
-      <nav>
-        <a href="/">Home</a>
-        <a href="/weddings">Weddings</a>
-        <a href="/corporate-gifting">Corporate gifting</a>
-        <a href="/subscriptions">Subscriptions</a>
-        <a href="/about">About</a>
-        <a href="/contact">Contact</a>
-      </nav>
-    </header>
-    <main>
-      <section class="hero">
-        <h1>Seasonal florals, composed with restraint</h1>
-        <p>Tokyo atelier for weddings, corporate gifting, and subscription arrangements.</p>
+<Base title="Hanazono Atelier — Seasonal florals for weddings and gifting">
+  <header>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/weddings">Weddings</a>
+      <a href="/corporate-gifting">Corporate gifting</a>
+      <a href="/subscriptions">Subscriptions</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="hero-eyebrow">Tokyo atelier</p>
+      <h1>Seasonal florals, composed with restraint</h1>
+      <span class="hero-tagline">Craft for commissioners</span>
+      <p class="hero-lead lead">
+        Tokyo atelier for weddings, corporate gifting, and subscription arrangements.
+      </p>
+      <div class="cta-row">
         <a href="/contact" class="cta-primary">Book a consultation</a>
         <a href="/subscriptions" class="cta-secondary">Browse the seasonal collection</a>
-      </section>
-    </main>
-  </body>
-</html>
+      </div>
+    </section>
+
+    <section class="proof-strip">
+      <h2>Proof from partners</h2>
+      <div class="proof-grid">
+        <article class="proof-card">
+          <p>“Hanazono understood restraint immediately — the installation felt composed, not decorated.”</p>
+          <p class="proof-meta">Kenji S., Tokyo Grand Hotel</p>
+        </article>
+        <article class="proof-card">
+          <p>“Our ceremony florals read editorial, not Pinterest. Exactly the tone we wanted.”</p>
+          <p class="proof-meta">Mariko T., Verdant Events</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="lanes">
+      <h2>Commission lanes</h2>
+      <div class="lane-grid">
+        <article class="lane-card">
+          <div class="lane-icon" aria-hidden="true">✿</div>
+          <h3>Weddings</h3>
+          <p>Seasonal ceremony work for couples and planners who care about craft.</p>
+        </article>
+        <article class="lane-card">
+          <div class="lane-icon" aria-hidden="true">◆</div>
+          <h3>Corporate gifting</h3>
+          <p>Programs for hospitality teams and offices that need a quiet signature.</p>
+        </article>
+        <article class="lane-card">
+          <div class="lane-icon" aria-hidden="true">❋</div>
+          <h3>Subscriptions</h3>
+          <p>Rotating arrangements composed around what is in season in Tokyo.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</Base>

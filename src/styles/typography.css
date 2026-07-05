@@ -1,0 +1,180 @@
+/* Global typographic foundation — tokens live in tokens.css */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+  letter-spacing: var(--tracking-normal);
+  color: var(--color-ink);
+  background-color: var(--color-cream);
+  font-kerning: normal;
+  font-optical-sizing: auto;
+}
+
+/* ——— Display hierarchy ——— */
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-ink);
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--text-display);
+  max-width: 16ch;
+}
+
+h2 {
+  font-size: var(--text-h2);
+  max-width: 22ch;
+}
+
+h3 {
+  font-size: var(--text-h3);
+  max-width: 28ch;
+}
+
+h4 {
+  font-size: var(--text-lg);
+}
+
+/* ——— Prose ——— */
+
+p {
+  margin: 0;
+  max-width: var(--measure-prose);
+  text-wrap: pretty;
+}
+
+.lead,
+.hero-lead {
+  font-family: var(--font-body);
+  font-size: var(--text-lead);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-normal);
+  color: var(--color-ink-muted);
+  max-width: var(--measure-lead);
+}
+
+small,
+.caption {
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+  color: var(--color-ink-subtle);
+}
+
+/* ——— Labels & navigation ——— */
+
+.kicker,
+.hero-eyebrow {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--tracking-wide);
+}
+
+nav a {
+  color: var(--color-ink-muted);
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: var(--color-ink);
+}
+
+/* ——— Page shell ——— */
+
+header {
+  padding: clamp(1.25rem, 3vw, 2rem) clamp(1.25rem, 5vw, 3.5rem);
+  border-bottom: 1px solid rgb(42 33 24 / 0.08);
+}
+
+main {
+  padding: clamp(2rem, 6vw, 4.5rem) clamp(1.25rem, 5vw, 3.5rem);
+}
+
+main > h1 {
+  margin-bottom: 0.75rem;
+}
+
+main > .lead {
+  margin-bottom: 0;
+}
+
+/* ——— Links & CTAs ——— */
+
+a {
+  color: inherit;
+}
+
+.cta-primary,
+.cta-secondary {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1;
+  letter-spacing: var(--tracking-wide);
+  text-decoration: none;
+  padding: 0.875rem 1.25rem;
+}
+
+.cta-primary {
+  color: var(--color-cream);
+  background: var(--color-ink);
+}
+
+.cta-secondary {
+  color: var(--color-ink);
+  border: 1px solid rgb(42 33 24 / 0.2);
+}
+
+.cta-primary:hover,
+.cta-primary:focus-visible,
+.cta-secondary:hover,
+.cta-secondary:focus-visible {
+  opacity: 0.88;
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-top: 1.75rem;
+}

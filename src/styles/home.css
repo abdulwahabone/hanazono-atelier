@@ -1,0 +1,106 @@
+/* Homepage — typographic rhythm and section hierarchy */
+
+.hero {
+  max-width: 42rem;
+  padding-bottom: clamp(2.5rem, 8vw, 5rem);
+}
+
+.hero-eyebrow {
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  margin-bottom: 0.5rem;
+}
+
+.hero-tagline {
+  display: block;
+  margin-bottom: 1.25rem;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-regular);
+  font-style: italic;
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-normal);
+  color: var(--color-ink-muted);
+}
+
+.hero-lead {
+  margin-top: 0.25rem;
+}
+
+.proof-strip,
+.lanes {
+  padding-top: clamp(2rem, 5vw, 3.5rem);
+  border-top: 1px solid rgb(42 33 24 / 0.08);
+}
+
+.proof-strip h2,
+.lanes h2 {
+  margin-bottom: 1.5rem;
+}
+
+.proof-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 40rem) {
+  .proof-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.proof-card p {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  line-height: var(--leading-snug);
+  color: var(--color-ink);
+  max-width: 36ch;
+}
+
+.proof-meta {
+  margin-top: 0.75rem;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-ink-subtle);
+  max-width: none;
+}
+
+.lane-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(17.5rem, 1fr));
+}
+
+.lane-card h3 {
+  margin: 0.75rem 0 0.5rem;
+}
+
+.lane-card p {
+  font-size: var(--text-base);
+  color: var(--color-ink-muted);
+}
+
+.lane-icon {
+  font-size: var(--text-xl);
+  line-height: 1;
+  color: var(--color-accent);
+}
+
+/* Intentional off-spec values for typeset mechanical pre-scan testing */
+
+.hero-eyebrow {
+  font-size: 12.6px;
+}
+
+.proof-meta {
+  font-size: 15px;
+}
+
+.hero-lead {
+  font-family: Inter, system-ui, sans-serif;
+}
