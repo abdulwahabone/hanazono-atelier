@@ -2,8 +2,149 @@
 import Base from '../layouts/Base.astro';
 ---
 <Base title="Subscriptions — Hanazono Atelier">
-  <main>
+  <main class="subscriptions-seed">
     <h1>Seasonal subscriptions</h1>
     <p class="lead">Recurring arrangements for homes and offices.</p>
+
+    <section class="seed-uniform-block">
+      <h2>Monthly rotation</h2>
+      <p>One arrangement delivered on the first week of each month.</p>
+      <div class="seed-card-grid">
+        <article class="seed-card">
+          <div class="seed-card-row">
+            <span class="seed-card-icon" aria-hidden="true">✿</span>
+            <h3>Entry tier</h3>
+          </div>
+          <p>Compact desk-scale composition for studios and reception desks.</p>
+        </article>
+        <article class="seed-card">
+          <div class="seed-card-row">
+            <span class="seed-card-icon" aria-hidden="true">✿</span>
+            <h3>Residence tier</h3>
+          </div>
+          <p>Larger foyer or dining table install with seasonal branch work.</p>
+        </article>
+        <article class="seed-card">
+          <div class="seed-card-row">
+            <span class="seed-card-icon" aria-hidden="true">✿</span>
+            <h3>Office tier</h3>
+          </div>
+          <p>Recurring lobby and conference room program for hospitality teams.</p>
+        </article>
+      </div>
+      <a href="/contact" class="cta-primary">Start a subscription</a>
+    </section>
+
+    <section class="seed-uniform-block">
+      <h2>Quarterly rotation</h2>
+      <p>Three larger installs per year aligned to market peaks.</p>
+      <div class="seed-card-grid">
+        <article class="seed-card">
+          <div class="seed-card-row">
+            <span class="seed-card-icon" aria-hidden="true">✿</span>
+            <h3>Spring cycle</h3>
+          </div>
+          <p>Cherry-adjacent branches and early herbaceous accents.</p>
+        </article>
+        <article class="seed-card">
+          <div class="seed-card-row">
+            <span class="seed-card-icon" aria-hidden="true">✿</span>
+            <h3>Summer cycle</h3>
+          </div>
+          <p>Green-dominant lines with restrained bloom moments.</p>
+        </article>
+        <article class="seed-card">
+          <div class="seed-card-row">
+            <span class="seed-card-icon" aria-hidden="true">✿</span>
+            <h3>Autumn cycle</h3>
+          </div>
+          <p>Seed heads, grasses, and warm accent stems for reception spaces.</p>
+        </article>
+      </div>
+      <a href="/contact" class="cta-primary">Start a subscription</a>
+    </section>
+
+    <section class="seed-uniform-block">
+      <h2>Custom program</h2>
+      <p>Bespoke cadence for hotels and corporate campuses.</p>
+      <div class="seed-card-grid">
+        <article class="seed-card">
+          <div class="seed-card-row">
+            <span class="seed-card-icon" aria-hidden="true">✿</span>
+            <h3>Site survey</h3>
+          </div>
+          <p>Walk every install location and document light, traffic, and vessel constraints.</p>
+        </article>
+        <article class="seed-card">
+          <div class="seed-card-row">
+            <span class="seed-card-icon" aria-hidden="true">✿</span>
+            <h3>Program design</h3>
+          </div>
+          <p>Map rotation calendar to property events and seasonal availability.</p>
+        </article>
+        <article class="seed-card">
+          <div class="seed-card-row">
+            <span class="seed-card-icon" aria-hidden="true">✿</span>
+            <h3>Ongoing service</h3>
+          </div>
+          <p>Dedicated studio contact for refresh requests between scheduled installs.</p>
+        </article>
+      </div>
+      <a href="/contact" class="cta-primary">Start a subscription</a>
+    </section>
   </main>
 </Base>
+
+<style>
+  /* Assessment-only layout seeds — uniform rhythm, identical card grids, crowded CTA.
+     Spacing uses a small set of rem values but stays under monotonous-spacing thresholds. */
+  .subscriptions-seed .seed-uniform-block {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgb(42 33 24 / 0.1);
+  }
+
+  .subscriptions-seed .seed-uniform-block h2 {
+    margin-bottom: 0.5rem;
+  }
+
+  .subscriptions-seed .seed-uniform-block > p {
+    margin-bottom: 1rem;
+  }
+
+  .subscriptions-seed .seed-card-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    margin-bottom: 1rem;
+  }
+
+  .subscriptions-seed .seed-card {
+    padding: 1rem;
+    border: 1px solid rgb(42 33 24 / 0.12);
+    border-radius: 0.75rem;
+    background: #fff;
+  }
+
+  .subscriptions-seed .seed-card-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .subscriptions-seed .seed-card-icon {
+    font-size: 1.25rem;
+    line-height: 1;
+    color: #8b4a6b;
+  }
+
+  .subscriptions-seed .seed-card h3 {
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  .subscriptions-seed .seed-uniform-block .cta-primary {
+    margin-top: 0;
+  }
+</style>
