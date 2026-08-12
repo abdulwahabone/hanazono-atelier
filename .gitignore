@@ -5,3 +5,7 @@ dist/
 # Linked impeccable skill (local dev install via skills link; lives outside this repo)
 .cursor/skills/impeccable
 .agents/skills/impeccable
+.claude/skills/impeccable
+
+# Image-generation API key
+.impeccable/.env
